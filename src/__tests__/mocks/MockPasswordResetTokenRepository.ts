@@ -1,7 +1,7 @@
-import { IPasswordResetTokenRepository } from '../../domain/repositories/IPasswordResetTokenRepository';
-import { PasswordResetToken } from '../../domain/entities/PasswordResetToken';
-import { PasswordResetTokenId } from '../../domain/value-objects/PasswordResetTokenId';
-import { UserId } from '../../domain/value-objects/UserId';
+import { IPasswordResetTokenRepository } from '@domain/repositories/IPasswordResetTokenRepository';
+import { PasswordResetToken } from '@domain/entities/PasswordResetToken';
+import { PasswordResetTokenId } from '@domain/value-objects/PasswordResetTokenId';
+import { UserId } from '@domain/value-objects/UserId';
 
 export class MockPasswordResetTokenRepository implements IPasswordResetTokenRepository {
   private tokens: Map<string, PasswordResetToken> = new Map();

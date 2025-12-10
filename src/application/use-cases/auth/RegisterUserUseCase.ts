@@ -1,14 +1,14 @@
-import { IUserRepository } from '../../../domain/repositories/IUserRepository';
-import { IRefreshTokenRepository } from '../../../domain/repositories/IRefreshTokenRepository';
-import { User } from '../../../domain/entities/User';
-import { RefreshToken } from '../../../domain/entities/RefreshToken';
-import { Email } from '../../../domain/value-objects/Email';
-import { Password } from '../../../domain/value-objects/Password';
-import { Role } from '../../../domain/value-objects/Role';
-import { RegisterUserDTO } from '../../dto/RegisterUserDTO';
-import { AuthTokenDTO } from '../../dto/AuthTokenDTO';
-import { JwtUtil, JwtPayload } from '../../../infrastructure/utils/JwtUtil';
-import { ConflictError } from '../../../shared/errors';
+import { IUserRepository } from '@domain/repositories/IUserRepository';
+import { IRefreshTokenRepository } from '@domain/repositories/IRefreshTokenRepository';
+import { User } from '@domain/entities/User';
+import { RefreshToken } from '@domain/entities/RefreshToken';
+import { Email } from '@domain/value-objects/Email';
+import { Password } from '@domain/value-objects/Password';
+import { Role } from '@domain/value-objects/Role';
+import { RegisterUserDTO } from '@application/dto/RegisterUserDTO';
+import { AuthTokenDTO } from '@application/dto/AuthTokenDTO';
+import { JwtUtil, JwtPayload } from '@infrastructure/utils/JwtUtil';
+import { ConflictError } from '@shared/errors';
 
 /**
  * Use Case: Register a new user

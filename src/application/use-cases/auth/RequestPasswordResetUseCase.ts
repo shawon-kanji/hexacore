@@ -1,13 +1,13 @@
-import { IUserRepository } from '../../../domain/repositories/IUserRepository';
-import { IPasswordResetTokenRepository } from '../../../domain/repositories/IPasswordResetTokenRepository';
-import { PasswordResetToken } from '../../../domain/entities/PasswordResetToken';
-import { Email } from '../../../domain/value-objects/Email';
-import { RequestPasswordResetDTO } from '../../dto/PasswordResetDTO';
+import { IUserRepository } from '@domain/repositories/IUserRepository';
+import { IPasswordResetTokenRepository } from '@domain/repositories/IPasswordResetTokenRepository';
+import { PasswordResetToken } from '@domain/entities/PasswordResetToken';
+import { Email } from '@domain/value-objects/Email';
+import { RequestPasswordResetDTO } from '@application/dto/PasswordResetDTO';
 import {
   generatePasswordResetToken,
   getPasswordResetExpiryDate,
   hashPasswordResetToken,
-} from '../../utils/passwordResetToken';
+} from '@application/utils/passwordResetToken';
 
 export interface RequestPasswordResetResult {
   resetToken: string | null;

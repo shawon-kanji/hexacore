@@ -1,7 +1,7 @@
 import { RepositoryFactory } from './RepositoryFactory';
-import { UserProfileService } from '../../application/services/UserProfileService';
-import { UserManagementService } from '../../application/services/UserManagementService';
-import { AuthService } from '../../application/services/AuthService';
+import { UserProfileService } from '@application/services/UserProfileService';
+import { UserManagementService } from '@application/services/UserManagementService';
+import { AuthService } from '@application/services/AuthService';
 
 /**
  * Service Factory (Composition Root)

@@ -1,7 +1,7 @@
 import { Request, Response, NextFunction } from 'express';
-import { UserProfileService } from '../../application/services/UserProfileService';
-import { UserManagementService } from '../../application/services/UserManagementService';
-import { ResponseHandler } from '../../shared/utils/response';
+import { UserProfileService } from '@application/services/UserProfileService';
+import { UserManagementService } from '@application/services/UserManagementService';
+import { ResponseHandler } from '@shared/utils/response';
 
 /**
  * User Controller

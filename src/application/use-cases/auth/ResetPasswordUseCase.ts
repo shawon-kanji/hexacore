@@ -1,10 +1,10 @@
-import { IUserRepository } from '../../../domain/repositories/IUserRepository';
-import { IPasswordResetTokenRepository } from '../../../domain/repositories/IPasswordResetTokenRepository';
-import { ResetPasswordDTO } from '../../dto/PasswordResetDTO';
-import { hashPasswordResetToken } from '../../utils/passwordResetToken';
-import { Password } from '../../../domain/value-objects/Password';
-import { NotFoundError, UnauthorizedError } from '../../../shared/errors';
-import { PasswordResetToken } from '../../../domain/entities/PasswordResetToken';
+import { IUserRepository } from '@domain/repositories/IUserRepository';
+import { IPasswordResetTokenRepository } from '@domain/repositories/IPasswordResetTokenRepository';
+import { ResetPasswordDTO } from '@application/dto/PasswordResetDTO';
+import { hashPasswordResetToken } from '@application/utils/passwordResetToken';
+import { Password } from '@domain/value-objects/Password';
+import { NotFoundError, UnauthorizedError } from '@shared/errors';
+import { PasswordResetToken } from '@domain/entities/PasswordResetToken';
 
 /**
  * Use Case: Reset Password using a password reset token

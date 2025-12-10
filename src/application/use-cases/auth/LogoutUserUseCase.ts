@@ -1,5 +1,5 @@
-import { IRefreshTokenRepository } from '../../../domain/repositories/IRefreshTokenRepository';
-import { UserId } from '../../../domain/value-objects/UserId';
+import { IRefreshTokenRepository } from '@domain/repositories/IRefreshTokenRepository';
+import { UserId } from '@domain/value-objects/UserId';
 
 /**
  * Use Case: Logout user

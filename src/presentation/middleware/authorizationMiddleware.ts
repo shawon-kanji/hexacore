@@ -1,5 +1,5 @@
 import { Request, Response, NextFunction } from 'express';
-import { UserRole, Role } from '../../domain/value-objects/Role';
+import { UserRole, Role } from '@domain/value-objects/Role';
 
 /**
  * Authorization Middleware (RBAC)

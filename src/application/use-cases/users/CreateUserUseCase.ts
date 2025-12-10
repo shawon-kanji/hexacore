@@ -1,10 +1,10 @@
-import { IUserRepository } from '../../../domain/repositories/IUserRepository';
-import { User } from '../../../domain/entities/User';
-import { Email } from '../../../domain/value-objects/Email';
-import { Password } from '../../../domain/value-objects/Password';
-import { Role, UserRole } from '../../../domain/value-objects/Role';
-import { CreateUserDTO } from '../../dto/CreateUserDTO';
-import { UserDTO } from '../../dto/UserDTO';
+import { IUserRepository } from '@domain/repositories/IUserRepository';
+import { User } from '@domain/entities/User';
+import { Email } from '@domain/value-objects/Email';
+import { Password } from '@domain/value-objects/Password';
+import { Role, UserRole } from '@domain/value-objects/Role';
+import { CreateUserDTO } from '@application/dto/CreateUserDTO';
+import { UserDTO } from '@application/dto/UserDTO';
 
 /**
  * Use Case: Create a new user

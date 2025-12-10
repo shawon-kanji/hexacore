@@ -1,6 +1,6 @@
 import { Request, Response, NextFunction } from 'express';
-import { AppError } from '../../shared/errors';
-import { logger } from '../../shared/utils/logger';
+import { AppError } from '@shared/errors';
+import { logger } from '@shared/utils/logger';
 
 /**
  * Global Error Handler Middleware

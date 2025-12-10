@@ -1,12 +1,12 @@
 import type { User as PrismaUser } from '@prisma/client';
-import { IUserRepository } from '../../../domain/repositories/IUserRepository';
-import { User } from '../../../domain/entities/User';
-import { UserId } from '../../../domain/value-objects/UserId';
-import { Email } from '../../../domain/value-objects/Email';
-import { Password } from '../../../domain/value-objects/Password';
-import { Role } from '../../../domain/value-objects/Role';
+import { IUserRepository } from '@domain/repositories/IUserRepository';
+import { User } from '@domain/entities/User';
+import { UserId } from '@domain/value-objects/UserId';
+import { Email } from '@domain/value-objects/Email';
+import { Password } from '@domain/value-objects/Password';
+import { Role } from '@domain/value-objects/Role';
 import { getPrismaClient } from '../../database/PrismaClient';
-import { ConflictError, NotFoundError } from '../../../shared/errors';
+import { ConflictError, NotFoundError } from '@shared/errors';
 
 /**
  * Prisma User Repository

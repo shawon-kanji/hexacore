@@ -1,7 +1,7 @@
-import { IUserRepository } from '../../domain/repositories/IUserRepository';
-import { User } from '../../domain/entities/User';
-import { UserId } from '../../domain/value-objects/UserId';
-import { Email } from '../../domain/value-objects/Email';
+import { IUserRepository } from '@domain/repositories/IUserRepository';
+import { User } from '@domain/entities/User';
+import { UserId } from '@domain/value-objects/UserId';
+import { Email } from '@domain/value-objects/Email';
 
 /**
  * Mock implementation of IUserRepository for testing

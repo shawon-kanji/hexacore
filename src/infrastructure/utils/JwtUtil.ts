@@ -1,5 +1,5 @@
 import jwt from 'jsonwebtoken';
-import { UserRole } from '../../domain/value-objects/Role';
+import { UserRole } from '@domain/value-objects/Role';
 
 export interface JwtPayload {
   userId: string;

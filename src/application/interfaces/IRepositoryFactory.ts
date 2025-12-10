@@ -1,6 +1,6 @@
-import { IUserRepository } from '../../domain/repositories/IUserRepository';
-import { IRefreshTokenRepository } from '../../domain/repositories/IRefreshTokenRepository';
-import { IPasswordResetTokenRepository } from '../../domain/repositories/IPasswordResetTokenRepository';
+import { IUserRepository } from '@domain/repositories/IUserRepository';
+import { IRefreshTokenRepository } from '@domain/repositories/IRefreshTokenRepository';
+import { IPasswordResetTokenRepository } from '@domain/repositories/IPasswordResetTokenRepository';
 
 /**
  * Repository Factory Interface

@@ -3,7 +3,7 @@ import { UserController } from '../controllers/UserController';
 import {
   createUserProfileService,
   createUserManagementService,
-} from '../../infrastructure/config/serviceFactory';
+} from '@infrastructure/config/serviceFactory';
 import { validate } from '../middlewares/validation';
 import {
   createUserSchema,

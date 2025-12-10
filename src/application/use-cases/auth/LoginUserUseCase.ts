@@ -1,11 +1,11 @@
-import { IUserRepository } from '../../../domain/repositories/IUserRepository';
-import { IRefreshTokenRepository } from '../../../domain/repositories/IRefreshTokenRepository';
-import { RefreshToken } from '../../../domain/entities/RefreshToken';
-import { Email } from '../../../domain/value-objects/Email';
-import { LoginUserDTO } from '../../dto/LoginUserDTO';
-import { AuthTokenDTO } from '../../dto/AuthTokenDTO';
-import { JwtUtil, JwtPayload } from '../../../infrastructure/utils/JwtUtil';
-import { UnauthorizedError } from '../../../shared/errors';
+import { IUserRepository } from '@domain/repositories/IUserRepository';
+import { IRefreshTokenRepository } from '@domain/repositories/IRefreshTokenRepository';
+import { RefreshToken } from '@domain/entities/RefreshToken';
+import { Email } from '@domain/value-objects/Email';
+import { LoginUserDTO } from '@application/dto/LoginUserDTO';
+import { AuthTokenDTO } from '@application/dto/AuthTokenDTO';
+import { JwtUtil, JwtPayload } from '@infrastructure/utils/JwtUtil';
+import { UnauthorizedError } from '@shared/errors';
 
 /**
  * Use Case: Login user

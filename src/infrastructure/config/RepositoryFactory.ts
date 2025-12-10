@@ -1,7 +1,7 @@
-import { IRepositoryFactory } from '../../application/interfaces/IRepositoryFactory';
-import { IUserRepository } from '../../domain/repositories/IUserRepository';
-import { IRefreshTokenRepository } from '../../domain/repositories/IRefreshTokenRepository';
-import { IPasswordResetTokenRepository } from '../../domain/repositories/IPasswordResetTokenRepository';
+import { IRepositoryFactory } from '@application/interfaces/IRepositoryFactory';
+import { IUserRepository } from '@domain/repositories/IUserRepository';
+import { IRefreshTokenRepository } from '@domain/repositories/IRefreshTokenRepository';
+import { IPasswordResetTokenRepository } from '@domain/repositories/IPasswordResetTokenRepository';
 import {
   getMySQLUserRepository,
   getMongoDBUserRepository,

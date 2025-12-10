@@ -1,11 +1,11 @@
-import { IUserRepository } from '../../../domain/repositories/IUserRepository';
-import { IRefreshTokenRepository } from '../../../domain/repositories/IRefreshTokenRepository';
-import { RefreshToken } from '../../../domain/entities/RefreshToken';
-import { UserId } from '../../../domain/value-objects/UserId';
-import { RefreshTokenDTO } from '../../dto/AuthTokenDTO';
-import { JwtUtil, JwtPayload } from '../../../infrastructure/utils/JwtUtil';
-import { UnauthorizedError, NotFoundError } from '../../../shared/errors';
-import { logger } from '../../../shared/utils/logger';
+import { IUserRepository } from '@domain/repositories/IUserRepository';
+import { IRefreshTokenRepository } from '@domain/repositories/IRefreshTokenRepository';
+import { RefreshToken } from '@domain/entities/RefreshToken';
+import { UserId } from '@domain/value-objects/UserId';
+import { RefreshTokenDTO } from '@application/dto/AuthTokenDTO';
+import { JwtUtil, JwtPayload } from '@infrastructure/utils/JwtUtil';
+import { UnauthorizedError, NotFoundError } from '@shared/errors';
+import { logger } from '@shared/utils/logger';
 
 /**
  * Use Case: Refresh access token

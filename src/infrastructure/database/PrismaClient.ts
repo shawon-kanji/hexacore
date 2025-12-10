@@ -1,5 +1,5 @@
 import { PrismaClient } from '@prisma/client';
-import { createLogger } from '../../shared/utils/logger';
+import { createLogger } from '@shared/utils/logger';
 
 const logger = createLogger({ module: 'Prisma' });
 

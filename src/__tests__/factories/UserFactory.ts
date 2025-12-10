@@ -1,8 +1,8 @@
-import { User } from '../../domain/entities/User';
-import { UserId } from '../../domain/value-objects/UserId';
-import { Email } from '../../domain/value-objects/Email';
-import { Password } from '../../domain/value-objects/Password';
-import { Role, UserRole } from '../../domain/value-objects/Role';
+import { User } from '@domain/entities/User';
+import { UserId } from '@domain/value-objects/UserId';
+import { Email } from '@domain/value-objects/Email';
+import { Password } from '@domain/value-objects/Password';
+import { Role, UserRole } from '@domain/value-objects/Role';
 
 export class UserFactory {
   /**

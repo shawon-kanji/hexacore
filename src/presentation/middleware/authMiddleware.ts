@@ -1,7 +1,7 @@
 import { Request, Response, NextFunction } from 'express';
-import { JwtUtil } from '../../infrastructure/utils/JwtUtil';
-import { UserRole } from '../../domain/value-objects/Role';
-import { logger } from '../../shared/utils/logger';
+import { JwtUtil } from '@infrastructure/utils/JwtUtil';
+import { UserRole } from '@domain/value-objects/Role';
+import { logger } from '@shared/utils/logger';
 
 /**
  * Augment Express Request interface to include authenticated user info

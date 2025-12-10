@@ -1,7 +1,7 @@
-import { IRefreshTokenRepository } from '../../../domain/repositories/IRefreshTokenRepository';
-import { RefreshToken } from '../../../domain/entities/RefreshToken';
-import { RefreshTokenId } from '../../../domain/value-objects/RefreshTokenId';
-import { UserId } from '../../../domain/value-objects/UserId';
+import { IRefreshTokenRepository } from '@domain/repositories/IRefreshTokenRepository';
+import { RefreshToken } from '@domain/entities/RefreshToken';
+import { RefreshTokenId } from '@domain/value-objects/RefreshTokenId';
+import { UserId } from '@domain/value-objects/UserId';
 import { RefreshTokenModel, IRefreshTokenDocument } from './RefreshTokenSchema';
 
 export class MongoDBRefreshTokenRepository implements IRefreshTokenRepository {

@@ -1,13 +1,13 @@
 import { Request, Response, NextFunction } from 'express';
-import { AuthService } from '../../application/services/AuthService';
-import { ResponseHandler } from '../../shared/utils/response';
-import { RegisterUserSchema } from '../../application/dto/RegisterUserDTO';
-import { LoginUserSchema } from '../../application/dto/LoginUserDTO';
-import { RefreshTokenSchema } from '../../application/dto/AuthTokenDTO';
+import { AuthService } from '@application/services/AuthService';
+import { ResponseHandler } from '@shared/utils/response';
+import { RegisterUserSchema } from '@application/dto/RegisterUserDTO';
+import { LoginUserSchema } from '@application/dto/LoginUserDTO';
+import { RefreshTokenSchema } from '@application/dto/AuthTokenDTO';
 import {
   RequestPasswordResetSchema,
   ResetPasswordSchema,
-} from '../../application/dto/PasswordResetDTO';
+} from '@application/dto/PasswordResetDTO';
 
 /**
  * Authentication Controller

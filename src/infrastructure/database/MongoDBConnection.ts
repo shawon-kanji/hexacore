@@ -1,5 +1,5 @@
 import mongoose from 'mongoose';
-import { createLogger } from '../../shared/utils/logger';
+import { createLogger } from '@shared/utils/logger';
 
 const logger = createLogger({ module: 'MongoDB' });
 
